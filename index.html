@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.1/math.min.js"></script>
+</head>
+<body>
+    <h1>Localizador de Raízes</h1>
+    <p>
+        Intervalo de busca: <strong>[-1000, 1000]</strong>.
+    </p>
+
+    <label for="inputFuncao">Função f(x):</label>
+    <input type="text" id="inputFuncao" value="x^3 - x - 2">
+
+    <label for="inputPrecisao">Número de casas decimais para a precisão:</label>
+    <input type="number" id="inputPrecisao" value="3">
+
+    <button onclick="encontrarRaiz()">Calcular</button>
+
+    <div id="saidaRaiz"></div>
+
+    <hr>
+
+    <h1>Solucionador de Sistemas Lineares</h1>
+    
+    <label for="inputTamanho">Número de equações (ex: 3):</label>
+    <input type="number" id="inputTamanho" value="3" min="2" max="10">
+    
+    <button onclick="gerarInputsMatriz()">Gerar Matriz</button>
+
+    <div id="conteinerMatriz"></div>
+
+    <button id="btnSolucionar" style="display:none;" onclick="solucionarSistema()">Solucionar</button>
+    
+    <div id="saidaSistema"></div>
+    <script src="script.js"></script>
+</body>
+</html>
